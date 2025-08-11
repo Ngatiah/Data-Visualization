@@ -1,0 +1,37 @@
+2️⃣ .sub(avg_flow)
+.sub() is a vectorized subtraction method in pandas.
+
+Here, avg_flow is a Series with the average flow value for each column in listf.
+
+pandas automatically aligns columns before subtracting, so each tower’s flow values are reduced by the average flow for that time range.
+
+Result → For each tower and time range, you get the deviation from the average.
+
+Example:
+If flow0-1 average = 100 and a tower’s flow0-1 = 90, then 90 - 100 = -10.
+
+
+3️⃣ .abs()
+Takes the absolute value of all deviations so that both above-average and below-average differences are positive.
+
+This is important because we care about “distance” from the mean, not direction.
+
+Example:
+-10 → 10
++15 → 15
+
+4️⃣ .sum(axis=1)
+Adds up the absolute deviations across columns for each row (tower).
+
+axis=1 means “sum horizontally” → you get one total difference score per tower.
+
+This is like computing a Manhattan distance from the average trend.
+
+5️⃣ combined_flow4['distance_to_avg'] = combined_flow4[listf].sub(avg_flow).abs().sum(axis=1)
+Stores this total difference score in a new column called 'distance_to_avg'.
+
+You can now use it to rank towers by how close they are to the average trend (nsmallest) or how far they are (outliers).
+
+SUMMARY : 
+That line calculates a single numeric score per tower representing 
+how far that tower’s flow values deviate from the overall average across all time ranges.
