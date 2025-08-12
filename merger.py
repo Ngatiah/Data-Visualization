@@ -13,4 +13,4 @@ def mergerFrame(path,colName):
     df = pd.read_csv(path,header=None, names=colNameList)
     return df
 
-print(mergerFrame('./Rn_OD_1-2.txt',['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow']))
+print(mergerFrame('./data/Rn_OD_1-2.txt',['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow']))

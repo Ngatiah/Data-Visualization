@@ -33,11 +33,11 @@ The median flow values across all towers
 
 '''
 # average of the 4 flow tower values
-# df_12 = pd.read_csv("./Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_01 = pd.read_csv("./Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_12 = pd.read_csv("./data/Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_01 = pd.read_csv("./data/Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow = df_01.join(df_12['flow'], lsuffix='0-1', rsuffix='1-2')
-# df_10_11 = pd.read_csv("./Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_11_12 = pd.read_csv("./Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_10_11 = pd.read_csv("./data/Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_11_12 = pd.read_csv("./data/Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow2 = combined_flow.join(df_10_11['flow'], lsuffix='1-2', rsuffix='10-11')
 # combined_flow3 = combined_flow2.join(df_11_12['flow'], lsuffix='10-11', rsuffix='11-12')
 # avg_flow = combined_flow3[:5][['flow0-1', 'flow1-2','flow10-11','flow11-12']].mean()
@@ -48,11 +48,11 @@ The median flow values across all towers
 # print(plt)
 
 # maximum of the 4 flow values
-# df_12 = pd.read_csv("./Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_01 = pd.read_csv("./Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_12 = pd.read_csv("./data/Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_01 = pd.read_csv("./data/Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow = df_01.join(df_12['flow'], lsuffix='0-1', rsuffix='1-2')
-# df_10_11 = pd.read_csv("./Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_11_12 = pd.read_csv("./Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_10_11 = pd.read_csv("./data/Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_11_12 = pd.read_csv("./data/Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow2 = combined_flow.join(df_10_11['flow'], lsuffix='1-2', rsuffix='10-11')
 # combined_flow3 = combined_flow2.join(df_11_12['flow'], lsuffix='10-11', rsuffix='11-12')
 # max_flow = combined_flow3[:5][['flow0-1', 'flow1-2','flow10-11','flow11-12']].max()
@@ -65,11 +65,11 @@ The median flow values across all towers
 
 
 # minimum of the 4 flow values
-# df_12 = pd.read_csv("./Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_01 = pd.read_csv("./Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_12 = pd.read_csv("./data/Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_01 = pd.read_csv("./data/Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow = df_01.join(df_12['flow'], lsuffix='0-1', rsuffix='1-2')
-# df_10_11 = pd.read_csv("./Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-# df_11_12 = pd.read_csv("./Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_10_11 = pd.read_csv("./data/Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+# df_11_12 = pd.read_csv("./data/Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 # combined_flow2 = combined_flow.join(df_10_11['flow'], lsuffix='1-2', rsuffix='10-11')
 # combined_flow3 = combined_flow2.join(df_11_12['flow'], lsuffix='10-11', rsuffix='11-12')
 # min_flow = combined_flow3[:5][['flow0-1', 'flow1-2','flow10-11','flow11-12']].min()
@@ -80,11 +80,11 @@ The median flow values across all towers
 # print(plt)
 
 # median of the 4 flow values
-df_12 = pd.read_csv("./Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-df_01 = pd.read_csv("./Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+df_12 = pd.read_csv("./data/Rn_OD_1-2.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+df_01 = pd.read_csv("./data/Rn_OD_0-1 (1).txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 combined_flow = df_01.join(df_12['flow'], lsuffix='0-1', rsuffix='1-2')
-df_10_11 = pd.read_csv("./Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
-df_11_12 = pd.read_csv("./Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+df_10_11 = pd.read_csv("./data/Rn_OD_10-11.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
+df_11_12 = pd.read_csv("./data/Rn_OD_11-12.txt", header=None, names=['oid', 'did', 'close_rid_origin', 'close_rid_dest', 'flow'])
 combined_flow2 = combined_flow.join(df_10_11['flow'], lsuffix='1-2', rsuffix='10-11')
 combined_flow3 = combined_flow2.join(df_11_12['flow'], lsuffix='10-11', rsuffix='11-12')
 median_flow = combined_flow3[:5][['flow0-1', 'flow1-2','flow10-11','flow11-12']].median()
